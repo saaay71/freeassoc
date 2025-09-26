@@ -1,0 +1,40 @@
+# Python
+__pycache__/
+*.py[cod]
+$py.class
+
+# Virtual environments
+.venv/
+venv/
+ENV/
+env/
+
+# Distribution / packaging
+build/
+dist/
+*.egg-info/
+pip-wheel-metadata/
+
+# Test caches
+.pytest_cache/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDEs
+.idea/
+.vscode/
+
+# Local env files
+.env
+.envrc
+
+# Logs
+*.log
+
+# Temporary
+*.swp
+
+# Example/temporary folder to remove from packaging
+tmp/
