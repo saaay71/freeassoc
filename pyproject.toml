@@ -30,8 +30,8 @@ dependencies = [
 ]
 
 [project.urls]
-"Homepage" = "https://github.com/saaay71/freeassoc"
-"Repository" = "https://github.com/saaay71/freeassoc"
+Homepage = "https://github.com/saaay71/freeassoc"
+Repository = "https://github.com/saaay71/freeassoc"
 
 [tool.setuptools]
 package-dir = {"" = "src"}
