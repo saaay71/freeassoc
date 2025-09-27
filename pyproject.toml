@@ -7,9 +7,19 @@ name = "freeassoc"
 version = "0.1.0"
 description = "Lightweight utilities for free-association processing: cleaning, embedding, projection, clustering, and label inference."
 readme = "README.md"
-license = "MIT"
+# Use PEP 639 license-expression (license classifiers are deprecated)
+license = { text = "MIT" }
 authors = [{name = "Ali Alhosseini", email = "saaay71@gmail.com"}]
 requires-python = ">=3.10"
+classifiers = [
+	"Programming Language :: Python :: 3",
+	"Programming Language :: Python :: 3 :: Only",
+	"Programming Language :: Python :: 3.10",
+	# license classifier removed per PEP 639; license expression above is used instead
+	"Operating System :: OS Independent",
+]
+
+keywords = ["free-association", "embeddings", "clustering", "projection"]
 
 dependencies = [
 "numpy",
@@ -22,16 +32,6 @@ dependencies = [
 [project.urls]
 "Homepage" = "https://github.com/saaay71/freeassoc"
 "Repository" = "https://github.com/saaay71/freeassoc"
-
-[project.classifiers]
-"Programming Language :: Python :: 3"
-"Programming Language :: Python :: 3 :: Only"
-"Programming Language :: Python :: 3.10"
-"License :: OSI Approved :: MIT License"
-"Operating System :: OS Independent"
-
-[project.keywords]
-"free-association, embeddings, clustering, projection"
 
 [tool.setuptools]
 package-dir = {"" = "src"}
